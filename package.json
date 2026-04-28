@@ -1,0 +1,13 @@
+{
+  "name": "arcot-india",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix react-app run dev",
+    "build": "npm --prefix react-app run build",
+    "start": "npm --prefix react-app run dev",
+    "preview": "npm --prefix react-app run preview"
+  },
+  "dependencies": {
+    "react-router-dom": "^7.14.2"
+  }
+}
